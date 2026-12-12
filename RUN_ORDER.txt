@@ -1,0 +1,9 @@
+RUN ORDER
+
+1) SYS AS SYSDBA -> Hotel_USER1_Full_Configuration.sql
+2) USER1        -> Hotel_USER1_FINAL.sql
+3) SYS AS SYSDBA -> Hotel_USER2_Full_Configuration.sql
+4) SYS AS SYSDBA -> Hotel_Manager_Full_Configuration.sql
+
+Use F5 (Run Script). Replace CHANGE_THIS_PASSWORD in each configuration
+file before running. Use the same Oracle database service/PDB for all users.
